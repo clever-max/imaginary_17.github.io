@@ -1,0 +1,95 @@
+#---------------------------
+# Hexo Theme Fluid 自定义配置
+# 此文件仅覆盖需要自定义的配置项，其余使用主题默认值
+# 配置指南: https://hexo.fluid-dev.com/docs/guide/
+#---------------------------
+
+
+#---------------------------
+# 全局
+# Global
+#---------------------------
+
+# 用于浏览器标签的图标
+favicon: /img/fluid.png
+
+# 用于苹果设备的图标
+apple_touch_icon: /img/fluid.png
+
+
+#---------------------------
+# 页头
+# Header
+#---------------------------
+
+navbar:
+  # 导航栏左侧的标题
+  blog_title: "Imaginary_17"
+
+  # 导航栏菜单
+  menu:
+    - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
+    - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
+    - { key: "category", link: "/categories/", icon: "iconfont icon-category-fill" }
+    - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    #- { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
+    #- { key: "links", link: "/links/", icon: "iconfont icon-link-fill" }
+
+
+#---------------------------
+# 首页
+# Home Page
+#---------------------------
+
+index:
+  # 首页副标题
+  slogan:
+    enable: true
+    text: "在这里记录我的想法"
+
+
+#---------------------------
+# 文章页
+# Post Page
+#---------------------------
+
+post:
+  # 文章标题下方的元信息
+  meta:
+    author:
+      enable: true
+
+  # 评论插件
+  comments:
+    enable: true
+    type: waline
+
+#---------------------------
+# 评论插件 - Waline
+# Comment plugins
+#---------------------------
+
+# Waline 基于 Vercel 部署，国内访问稳定
+waline:
+  serverURL: https://mywebsitecomment-9em1g04df-clever-maxs-projects.vercel.app/
+  path: window.location.pathname
+  meta: ['nick', 'mail', 'link']
+  requiredMeta: ['nick']
+  lang: zh-CN
+  emoji: ['https://cdn.jsdelivr.net/gh/walinejs/emojis/weibo']
+  dark: 'html[data-user-color-scheme="dark"]'
+  wordLimit: 0
+  pageSize: 10
+
+
+#---------------------------
+# 关于页
+# About Page
+#---------------------------
+
+about:
+  enable: true
+  name: "Imaginary_17"
+  intro: "一个关于技术与生活的博客"
+  icons:
+    - { class: "iconfont icon-github-fill", link: "https://github.com/clever-max", tip: "GitHub" }
